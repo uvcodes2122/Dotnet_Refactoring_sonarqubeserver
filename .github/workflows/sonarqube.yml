@@ -29,5 +29,5 @@ jobs:
             -Dsonar.projectName=Refactoring-legacy-Pharmacy-uc2
             -Dsonar.host.url=${{ env.sonarQubeUrl }}
             -Dsonar.login=${{ secrets.sonarQubeToken }}
-            -Dsonar.exclusions=documentation/*,.vscode/*,**/wwwroot/**
+            -Dsonar.exclusions=documentation/*,.vscode/*
             -Dsonar.newCode.referenceBranch=main
